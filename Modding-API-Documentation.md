@@ -5,7 +5,7 @@ Example mod accessing the gdmod namespace:
 ```js
 let mymod = gdmod.Mod(
     "Hello",
-    1.2.3,
+    "1.2.3",
     ["example", "API"]
 );
 
