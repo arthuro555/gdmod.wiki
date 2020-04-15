@@ -16,4 +16,4 @@ This tool provoides multiple ways of helping you developing a mod in following w
 
 While the modding API is always included, it isn't required. If you want you can use GDMod as a mod loader only and handle all the rest by yourself (for maximum flexibility).
 
-Continue to the [Developer Quick Start](#)
+Continue to the [Developer Quick Start](https://github.com/arthuro555/gdmod/wiki/Developer-Quick-Start)
