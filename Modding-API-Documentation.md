@@ -1,22 +1,15 @@
 Welcome to The Modding API Documentation!
 
-The modding API Consists of a namespace, the global `gdmod` namespace.
+The modding API Consists of a namespace, the global `GDAPI` namespace.
 Example mod accessing the gdmod namespace:
 ```js
-let mymod = gdmod.Mod(
-    "Hello",
-    "1.2.3",
-    ["example", "API"]
-);
+let mymod = GDAPI.Mod();
 
-gdmod.registerMod(mymod);
+mymod.preEvent = function(runtimeScene) {
+    console.log("Hello World!");
+}
 
-mymod.on("sceneChange", (scene) => {
-  let object = scene
-    .addObject("testObject", new gdjs.RuntimeObject());
-
-  object.setX(0)
-});
+GDAPI.loadMod(mymod);
 ```
 
 This is an invalid API, just serving as example.
