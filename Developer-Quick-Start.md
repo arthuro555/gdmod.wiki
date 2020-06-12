@@ -14,4 +14,4 @@ A GDMod mod is basically a zip file. It contains three folder:
 # Hello World
 
 Let's create a Hello World mod. Clone this repository and copy the Hello World mod from the Template Mods folder to any place you want.
-Now open code/main.js, and in the mod definition, replace `MyAwesomeMod.message` with a string of your choice. Zip the 3 folders, and load the mod. Open the console and there you go! You made your first GDevelop Mod! Your message should get spammed in the console.
+Now open code/main.js, and in the mod definition, replace `MyAwesomeMod.message` with a string of your choice. Zip the 3 folders, and load the mod. Open the console and there you go! You made your first GDevelop Mod! Your message should get spammed in the console. Now if you open the debugger and replace the value of `MyAwesomeMod.message` with something else, it will get spammed instead.
