@@ -26,7 +26,9 @@ You need to click the extension to open the popup. It will check if the page has
 
 Click on the button to open the control pannel. You now have a control pannel linked to the game.
 
-Now to load a mod, simply go to the mod manager tab, select load a mod, and select a mod file. After a few seconds it should be loaded.
+Now to load a mod, simply go to the mod manager tab, select load a mod, and select a mod file.
+![Mod loader](https://i.imgur.com/Gyl9T0a.png)
+After a few seconds it should be loaded.
 
 ## Local Games
 
