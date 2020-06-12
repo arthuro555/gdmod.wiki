@@ -1,6 +1,6 @@
 [Home](https://github.com/arthuro555/gdmod/wiki)  
 
-Developer Documentation:  
+Player Documentation:  
 * [Installation Instructions](https://github.com/arthuro555/gdmod/wiki/Installation-Guide)
 
 Developer Documentation:
