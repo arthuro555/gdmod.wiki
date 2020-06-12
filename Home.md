@@ -6,7 +6,7 @@ GDMod is a tool that helps user and developpers creating and installing mods for
 
 #### I am a Player
 This tool will allow you to install mods for some GDevelop games. It also contains a Mod verification system so you can know wich mods are trustworthy. Be careful tho, mods execute code on your computer. Always be careful to load only trusted mods into your games!
-Continue to the [Installation Guide](#)
+Continue to the [Installation Guide](https://github.com/arthuro555/gdmod/wiki/Installation-Guide)
 
 #### I am a Developer/Modder
 This tool provoides multiple ways of helping you developing a mod in following ways:
