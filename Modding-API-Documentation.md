@@ -1,15 +1,23 @@
-Welcome to The Modding API Documentation!
+Welcome to the modding API Documentation!
 
-The modding API Consists of a namespace, the global `GDAPI` namespace.
-Example mod accessing the gdmod namespace:
+The modding API consists of a namespace, the global `GDAPI` namespace.
+Example code using GDAPI:
 ```js
-let mymod = GDAPI.Mod();
+var mymod = GDAPI.Mod();
 
 mymod.preEvent = function(runtimeScene) {
     console.log("Hello World!");
 }
 
-GDAPI.loadMod(mymod);
+return mymod;
 ```
+or with more recent syntax:
+```js
+class myMod extends GDAPI.Mod {
+    preEvent(runtimeScene) {
+        console.log("Hello World!");
+    };
+}
 
-This is an invalid API, just serving as example.
+return myMod;
+```
