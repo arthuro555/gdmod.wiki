@@ -13,8 +13,17 @@ A reference to the [gdjs.RuntimeGame](https://docs.gdevelop-app.com/GDJS%20Runti
 ## `GDAPI.registerCallback: (callbackType: GDAPI.CALLBACKS, callbackFunction: (runtimeScene: gdjs.RuntimeScene) => void) => void`
 Registers a callback for a specific lifetime event.
 
+## `GDAPI.unregisterCallback: (callbackType: GDAPI.CALLBACKS, callbackFunction: (runtimeScene: gdjs.RuntimeScene) => void) => void`
+Unregisters a previously registered callback for a specific lifetime event.
+
 ## `GDAPI.ModManager.get: (modID: string) => GDAPI.Mod | undefined`
 Returns a loaded Mod instance or undefined if it not loaded or not existing.
+
+## `GDAPI.ModManager.has: (modID: string) => boolean`
+Returns true if the manager contains a mod with the uid passed.
+
+## `GDAPI.ModManager.unload: (modID: string) => void`
+Unloads a mod by its uid.
 
 ## `GDAPI.ModManager.getAllMods: () => GDAPI.Mod[]`
 Returns an array with all loaded Mod instances.
@@ -59,11 +68,8 @@ This is automatically called after running the event sheet code.
 #### `sceneChanged: (runtimeScene: gdjs.RuntimeScene) => void`
 This is automatically called when the scene is changed. This is useful for recreating an object if it is supposed to always stay visible to the user. See the FPS template mod as example.
 
-### Attributes:
-
-### `metadata: Object`
-The metadata attribute contains the base mods settings defined in the mod manifest for the mod manager.
-
+## `unload: () => void`
+This is called when the mod is being unloaded to allow additional cleanup to be done.
 
 ## `GDAPI.CALLBACKS: Enum`
 This is the list of possible registerable callbacks. Note that FIRST_SCENE_LOADED will never actually be called, as mods are 
