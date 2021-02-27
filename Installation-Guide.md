@@ -41,15 +41,15 @@ To install the cli, only this simple command is needed:
 #### Patching games:
 In most cases, you will want to patch an electron game, as it is the default export platform for PC in Gdevelop.
 To do so, it's pretty simple. First, locate the executable o the game (the .exe file). Once you have found it, find the resources folder in the same directory. Inside it, there should be an app.asar file. Copy the path to the file and paste it into this:  
-`gdmodcli install-loader-asar "path/to/file"`  
+`gdmod-cli install-loader-asar "path/to/app.asar"`  
 Let's say I have this game for example:  
 ![Example directory](https://i.imgur.com/VyIh4jX.png)  
 Then this would be the path:  
 ![Example directory 2](https://i.imgur.com/nO0PwiP.png)  
 So I would type in:  
-`gdmodcli install-loader-asar "D:\Downloads\game-windows (4)\resources\app.asar"`  
+`gdmodcli install-loader-asar "D:\\Downloads\\game-windows (4)\\resources\\app.asar"`  
 
-This will install the modloader into your game. Start your game once to initialize it. There sould now be a mods folder next to your app.asar:  
+This will install the mod loader into your game. Start your game once to initialize it. There sould now be a mods folder next to your app.asar:  
 ![Example directory 3](https://i.imgur.com/3d8tOw8.png)  
 
 
