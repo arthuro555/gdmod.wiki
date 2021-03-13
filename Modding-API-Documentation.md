@@ -31,9 +31,6 @@ Returns an array with all loaded Mod instances.
 ## `GDAPI.extTools.loadExtension: (extensionName: string) => void`
 Hot loads a GDevelop extension, so that you can use all GDevelop functionality even if that feature wasn't exported.
 
-## `GDAPI.SceneTools.addObjectToScene: (runtimeObject: gdjs.RuntimeObject) => void`
-Adds an object instance to the current scene.
-
 ## Classes:
 ## `GDAPI.Mod`
 This class describes a GDMod mod that can be returned by the JavaScript code. Using it has advantages: 
