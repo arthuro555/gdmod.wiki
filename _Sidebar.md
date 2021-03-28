@@ -5,4 +5,4 @@ Player Documentation:
 
 Developer Documentation:
 * [Quick Start](https://github.com/arthuro555/gdmod/wiki/Developer-Quick-Start)
-* [API Doc](https://github.com/arthuro555/gdmod/wiki/Modding-API-Documentation)
+* [API Doc](https://arthuro555.github.io/gdmod/)
