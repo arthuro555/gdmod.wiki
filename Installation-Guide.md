@@ -38,20 +38,29 @@ To install the cli, only this simple command is needed:
 
 ### Usage
 
-#### Patching games:
-In most cases, you will want to patch an electron game, as it is the default export platform for PC in Gdevelop.
-To do so, it's pretty simple. First, locate the executable o the game (the .exe file). Once you have found it, find the resources folder in the same directory. Inside it, there should be an app.asar file. Copy the path to the file and paste it into this:  
-`gdmod-cli install-loader-asar "path/to/app.asar"`  
-Let's say I have this game for example:  
-![Example directory](https://i.imgur.com/VyIh4jX.png)  
-Then this would be the path:  
-![Example directory 2](https://i.imgur.com/nO0PwiP.png)  
-So I would type in:  
-`gdmodcli install-loader-asar "D:\\Downloads\\game-windows (4)\\resources\\app.asar"`  
+#### 1. Patching games:
 
-This will install the mod loader into your game. Start your game once to initialize it. There sould now be a mods folder next to your app.asar:  
+In most cases, you will want to patch an electron game, as it is the default export platform for PC in Gdevelop. Here is how to do so:  
+
+1.1 Locate the executable of the game (the .exe file).  
+1.2 Find the resources folder in the same directory. Inside it, there should be an app.asar file.  
+1.3 Copy the path to the file.  
+
+Example:    
+For this game:  
+![Example directory](https://i.imgur.com/VyIh4jX.png)  
+This would be the path:  
+![Example directory 2](https://i.imgur.com/nO0PwiP.png)  
+
+1.4 Run the gdmod patcher, by executing this command in the cmd: `gdmod-cli install asar <path/to/the/app.asar>`  
+For the example above, I would type `gdmod-cli install asar "D:\\Downloads\\game-windows (4)\\resources\\app.asar"`  
+1.5 Start the now patched game once.  
+1.6 There should now be a mods folder next to your app.asar:  
 ![Example directory 3](https://i.imgur.com/3d8tOw8.png)  
 
 
-#### Installing mods:
-Installing mods is as easy as it can get! You only need to drop the zip file of the mods into the mods folder next to your app.asar.
+#### 2. Installing mods:
+2.1 Download the mod zip file.  
+2.2 Make sure you started the ptched game at least once, so that a `mods` directory appeared next to the app.asar file.  
+2.3 Drop your mod zip file into the mods folder.  
+2.4 Start/restart your game to to load the mod.  
