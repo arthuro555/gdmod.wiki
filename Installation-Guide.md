@@ -34,7 +34,7 @@ After a few seconds it should be loaded.
 ### Installation
 The base patcher (local loader) is currently available in the form of a node based CLI. To use it you will therefore require [node](https://nodejs.org/en/download/) (latest LTS version recommended).
 To install the cli, only this simple command is needed:  
-`npm i -g gdmod`  
+`npm i -g @gdmod/cli`  
 
 ### Usage
 
@@ -61,6 +61,6 @@ For the example above, I would type `gdmod-cli install asar "D:\\Downloads\\game
 
 #### 2. Installing mods:
 2.1 Download the mod zip file.  
-2.2 Make sure you started the ptched game at least once, so that a `mods` directory appeared next to the app.asar file.  
+2.2 Make sure you started the patched game at least once, so that a `mods` directory appeared next to the app.asar file.  
 2.3 Drop your mod zip file into the mods folder.  
 2.4 Start/restart your game to to load the mod.  
