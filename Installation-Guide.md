@@ -8,22 +8,22 @@ The instructions depend on the loader you are using (web game or a local game).
 
 ## Web Games
 
-For web games you need the patcher extension (web loader). It will automatically patch games for you when loading the page, and you can then click its icon to open the control pannel, from which you can control the game and load mods.
+For web games you need the patcher extension (web loader). It will automatically patch games for you when loading the page, and you can then click its icon to open the control panel, from which you can control the game and load mods.
 
 #### Install it:
 For Firefox, install it from [the extension gallery](https://addons.mozilla.org/en-US/firefox/addon/gdmod/).  
 For Edge install it from [the edge extension store](https://microsoftedge.microsoft.com/addons/detail/gdmod-patcher/fobiicfnnmcnppmanflcijpcfahkfkbp).  
-For Chrome, sadly, it costs money to publish an extension, which I don't currently have. You will have to download it in developper mode. To do so, go to [the realeases tab](https://github.com/arthuro555/gdmod/releases), and download the latest zip of the GDMod Patcher Extension. Unzip it to a known directory. Then, go to the chrome extension manager by typing in a new tab chrome://extensions. Make sure to enable developer mode in the top left. Then click install unpacked extension, and select the directory where you extracted the extension files. The extension should appear in the list of extensions.
+For Chrome, sadly, it costs money to publish an extension, which I don't currently have. You will have to download it in developer mode. To do so, go to [the releases tab](https://github.com/arthuro555/gdmod/releases), and download the latest zip of the GDMod Patcher Extension. Unzip it to a known directory. Then, go to the chrome extension manager by typing in a new tab chrome://extensions. Make sure to enable developer mode in the top left. Then click install unpacked extension, and select the directory where you extracted the extension files. The extension should appear in the list of extensions.
 
 #### Usage:
 First, go to a page with a game. You need to click the extension to open the popup. It will check if the page has a GDevelop game:  
 
-*Here, There is no game, so you cannot open the control pannel*
+*Here, There is no game, so you cannot open the control panel*
 ![Here, no game: impossible to open the control pannel.](https://i.imgur.com/C631xyu.png)  
-*Here there is a game, so you can open the control pannel.*
+*Here there is a game, so you can open the control panel.*
 ![Here there is a game, so you can open the control pannel.](https://i.imgur.com/Td055KS.png)  
 
-Click on the button to open the control pannel. You now have a control pannel linked to the game.
+Click on the button to open the control panel. You now have a control panel linked to the game.
 
 Now to load a mod, simply go to the mod manager tab, select load a mod, and select a mod file.
 ![Mod loader](https://i.imgur.com/Gyl9T0a.png)
@@ -40,7 +40,7 @@ To install the cli, only this simple command is needed:
 
 #### 1. Patching games:
 
-In most cases, you will want to patch an electron game, as it is the default export platform for PC in Gdevelop. Here is how to do so:  
+In most cases, you will want to patch an electron game, as it is the default export platform for PC in GDevelop. Here is how to do so:  
 
 1.1 Locate the executable of the game (the .exe file).  
 1.2 Find the resources folder in the same directory. Inside it, there should be an app.asar file.  
