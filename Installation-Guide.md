@@ -1,6 +1,6 @@
 # Installation Guide
 
-To use mod GDevelop game wih GDMod, two steps are required:  
+To mod your GDevelop game with GDMod, two steps are required:  
 1. Patch the game with one of GDmods loaders
 2. Load the mod into the game
 
